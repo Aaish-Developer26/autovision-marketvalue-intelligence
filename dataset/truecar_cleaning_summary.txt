@@ -9,7 +9,7 @@ Duplicate VIN rows removed after merge: 0
 Rows removed by domain filters: 279
 Dataset reference year used for VehicleAge: 2019
 Final cleaned shape: (1227584, 15)
-Saved cleaned dataset to: D:\CPP Project\dataset\truecar_clean.csv
+Saved cleaned dataset to: C:\Users\abbasmeh\Personal\Git\autovision-marketvalue-intelligence\dataset\truecar_clean.csv
 
 Engineered features added:
 - VehicleAge

@@ -331,3 +331,41 @@ If both are close, depreciation patterns are somewhat similar.
 
 This gives you a proper hypothesis-testing style extension.
 
+---
+
+# Streamlit Apps
+
+Two interactive web apps are included, each backed by its own trained model.
+
+## app.py — US Market Value Predictor
+
+**Model:** Random Forest Tuned · Trained on ~500K TrueCar listings · R² = 0.893 · MAE = $2,238
+
+**Features:**
+- Select Make, enter Model name, Year (slider), Mileage, City, and State
+- Outputs predicted fair market value with ±15% confidence bounds
+- Optional price check: enter a listing price to get a **pricing verdict** (Underpriced / Fairly Priced / Overpriced) with a dollar-difference explanation
+
+**Run:**
+```bash
+streamlit run app.py
+```
+
+---
+
+## app_pakistan.py — Pakistan Car Value Forecaster
+
+**Model:** LightGBM · Trained on 47,608 PakWheels listings · R² = 0.93
+
+**Features:**
+- Sidebar inputs: Make (dropdown), Model (filtered by make), Year, Mileage (km), Fuel Type, Transmission, Engine Capacity (cc), City
+- Configurable projection: expected km/year and forecast horizon (3–10 years)
+- Outputs a **10-year depreciation curve** (line chart + year-by-year table in Lakhs PKR)
+- **Sell/Hold recommendation** based on where the steepest single-year value drop occurs
+- Optional asking price check: flags listing as underpriced, fairly priced, or overpriced
+
+**Run:**
+```bash
+streamlit run app_pakistan.py
+```
+
